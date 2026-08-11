@@ -27,7 +27,7 @@ const socials: Social[] = [
   { label: 'Facebook', href: 'https://www.facebook.com/amitkumarcool13/', icon: FacebookIcon },
 ]
 
-const upiPaymentUrl = 'upi://pay?pa=ramandesigns9%40oksbi&pn=Amit&tn=Support%2090s%20Yaadein&cu=INR'
+const upiPaymentUrl = 'upi://pay?pa=amitkrg124%40ybl&pn=Amit&tn=Support%2090s%20Yaadein&cu=INR'
 
 export function CreatorRadio() {
   const [supportOpen, setSupportOpen] = useState(false)
@@ -73,11 +73,11 @@ export function CreatorRadio() {
           <h2 id="support-title">Keep these memories playing.</h2>
           <p className="support-sheet__note">If 90s Yaadein brought back a smile, you can help me make the next memory. No pressure—being here already means a lot.</p>
           <div className="support-sheet__qr">
-            <img src="/upi-qr.png?v=1" alt="UPI QR code to support Amit at ramandesigns9@oksbi" />
+            <img src="/upi-qr.png?v=2" alt="UPI QR code to support Amit at amitkrg124@ybl" />
           </div>
           <strong>Scan with any UPI app</strong>
           <a className="support-sheet__pay" href={upiPaymentUrl}>Pay with UPI</a>
-          <small>Paying Amit · ramandesigns9@oksbi</small>
+          <small>Paying Amit · amitkrg124@ybl</small>
           <p className="support-sheet__thanks"><Heart size={11} fill="currentColor" /> Thank you for keeping nostalgia alive.</p>
         </motion.section>
       </motion.div>}
